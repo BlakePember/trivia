@@ -12,311 +12,313 @@ export interface CurrentEventsMeta {
  * and pushed to a review branch (`trivia/current-events-YYYY-MM-DD`).
  */
 export const CURRENT_EVENTS_META: CurrentEventsMeta = {
-  updatedAt: '2026-12-08',
-  weekOf: 'Week of Dec 1–8, 2026',
+  updatedAt: '2026-12-17',
+  weekOf: 'Week of Dec 10–17, 2026',
   headlineSummary:
-    'AfD wins Saxony-Anhalt premiership, Roman Telescope’s first images, Europa Clipper’s Earth flyby, Verstappen wins in Abu Dhabi, Pantone’s Aqua Splash & more.',
+    'Congress overrides Trump’s Epstein files veto, Israel swears in PM Gadi Eisenkot, TIME names Dario Amodei Person of the Year, asteroid Bennu yields triphosphate, Celtics win NBA Cup & more.',
 };
 
 export const CURRENT_EVENTS_QUESTIONS: StaticQuestionSeed[] = [
   {
-    id: 'cur-2026-12-08-01',
+    id: 'cur-2026-12-17-01',
     category: 'current-events',
     quizId: 'cur-weekly',
     difficulty: 'easy',
-    promptLabel: 'GERMAN POLITICS · DEC 2026',
+    promptLabel: 'U.S. POLITICS · DEC 2026',
     prompt:
-      'On December 8, 2026, Ulrich Siegmund became the first far-right politician since World War II elected to lead a German state government after winning the premiership of which state?',
-    answer: 'Saxony-Anhalt',
-    aliases: ['Sachsen-Anhalt'],
-    distractors: ['Bavaria', 'Thuringia', 'Brandenburg'],
-    explanation:
-      'AfD politician Ulrich Siegmund won 44 votes in the second round of voting in Magdeburg, breaking Germany’s long-standing mainstream political "firewall" against the far-right party.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-02',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'medium',
-    promptLabel: 'WORLD DIPLOMACY · DEC 2026',
-    prompt:
-      'On December 7, 2026, Ukrainian President Volodymyr Zelenskyy addressed the Fifth Parliamentary Summit of the International Crimea Platform and spoke at Chatham House in which European capital?',
-    answer: 'London',
-    distractors: ['Paris', 'Berlin', 'Brussels'],
-    explanation:
-      'Hosted by the UK Parliament in London, the summit drew nearly 80 parliamentary delegations as UK Prime Minister Andy Burnham pledged additional Storm Shadow cruise missiles for Ukraine.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-03',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'hard',
-    promptLabel: 'EUROPEAN POLITICS · DEC 2026',
-    prompt:
-      'On December 8, 2026, the center-right European People’s Party (EPP) Political Assembly voted unanimously to suspend the ruling party of which Balkan nation for 12 months?',
-    answer: 'Serbia',
-    aliases: ['Republic of Serbia'],
-    distractors: ['Hungary', 'Croatia', 'Albania'],
-    explanation:
-      'The EPP suspended Serbia’s ruling Serbian Progressive Party (SNS) as an associate member over concerns regarding democratic backsliding, protest crackdowns, and ties with Russia.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-04',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'easy',
-    promptLabel: 'SPACE TELESCOPES · DEC 2026',
-    prompt:
-      'At the AGU annual meeting on December 7, 2026, NASA unveiled the first operational images—including a 10-gigapixel Milky Way mosaic—from which newly commissioned space telescope?',
-    answer: 'Nancy Grace Roman Space Telescope',
-    aliases: ['Roman Space Telescope', 'Nancy Grace Roman', 'Roman'],
+      'On December 17, 2026, the U.S. House (415–5) and Senate (98–1) enacted the Epstein Files Transparency Act II into law by accomplishing what rare constitutional feat?',
+    answer: 'Overriding a presidential veto',
     distractors: [
-      'James Webb Space Telescope',
-      'Vera C. Rubin Observatory',
-      'Euclid Space Telescope',
+      'Invoking the 25th Amendment',
+      'Ratifying a constitutional amendment',
+      'Passing a balanced budget resolution',
     ],
     explanation:
-      'Launched on August 30, 2026 to Lagrange Point 2, the Nancy Grace Roman Space Telescope also demonstrated a coronagraph capable of blocking over 99.9999% of a star’s light to help image exoplanets.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-05',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'medium',
-    promptLabel: 'PLANETARY SCIENCE · DEC 2026',
-    prompt:
-      'Passing within roughly 2,006 miles of Earth on December 3, 2026, NASA’s Europa Clipper used our planet’s gravity to slingshot toward which giant planet’s icy ocean moon?',
-    answer: 'Jupiter',
-    distractors: ['Saturn', 'Uranus', 'Neptune'],
-    explanation:
-      'Europa Clipper’s high-speed Earth gravity assist put NASA’s largest deep-space probe on course to reach the Jovian system in April 2030 to study Europa’s subsurface ocean.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-06',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'medium',
-    promptLabel: 'ASTRONOMY · DEC 2026',
-    prompt:
-      'Released by the European Space Agency on December 2, 2026, Data Release 4 from which star-mapping observatory cataloged 2.8 billion celestial objects and uncovered 23 new dormant black holes?',
-    answer: 'Gaia',
-    aliases: ['Gaia space telescope', 'ESA Gaia'],
-    distractors: ['Hubble', 'Chandra', 'Planck'],
-    explanation:
-      'Spanning 400 terabytes and 1.5 trillion observations, Gaia DR4 delivered the mission’s first principal data trove on Milky Way structure, binary stars, and thousands of candidate exoplanets.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-07',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'hard',
-    promptLabel: 'SOLAR PHYSICS · DEC 2026',
-    prompt:
-      'Announced by Uppsala University researchers on December 8, 2026, advanced non-equilibrium atmospheric modeling revealed that the Sun contains 55% more of which precious metal than previously thought?',
-    answer: 'Silver',
-    distractors: ['Gold', 'Platinum', 'Palladium'],
-    explanation:
-      'The revised solar spectroscopy model resolved a decades-old discrepancy, bringing estimates of the Sun’s silver abundance in line with levels measured in primitive meteorites.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-08',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'easy',
-    promptLabel: 'FORMULA 1 · DEC 2026',
-    prompt:
-      'At the season-ending Abu Dhabi Grand Prix on December 6, 2026, which Red Bull Racing driver overtook Oscar Piastri on the penultimate lap to claim victory?',
-    answer: 'Max Verstappen',
-    aliases: ['Verstappen'],
-    distractors: ['Andrea Kimi Antonelli', 'George Russell', 'Lando Norris'],
-    explanation:
-      'Using a late-race soft-tire charge, Max Verstappen passed both newly crowned champion Andrea Kimi Antonelli (3rd) and McLaren’s Oscar Piastri (2nd) to win at Yas Marina.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-09',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'medium',
-    promptLabel: 'COLLEGE FOOTBALL · DEC 2026',
-    prompt:
-      'In the final 12-team College Football Playoff rankings released on December 6, 2026, which 13–0 Big 12 champion earned the No. 2 overall seed as the nation’s lone undefeated FBS team?',
-    answer: 'Utah',
-    aliases: ['Utah Utes'],
-    distractors: ['Georgia', 'Notre Dame', 'Wake Forest'],
-    explanation:
-      'Georgia (12–1) claimed the No. 1 seed, undefeated Utah (13–0) took No. 2, Notre Dame (11–1) landed at No. 3, and ACC champion Wake Forest (12–1) jumped to No. 4 for the final bye.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-10',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'hard',
-    promptLabel: 'NBA CUP · DEC 2026',
-    prompt:
-      'Which two Western Conference teams advanced from the December 4–5, 2026 NBA Cup quarterfinals to join Boston and Atlanta in the semifinals?',
-    answer: 'San Antonio Spurs and Memphis Grizzlies',
-    distractors: [
-      'Dallas Mavericks and Portland Trail Blazers',
-      'Denver Nuggets and Oklahoma City Thunder',
-      'Los Angeles Lakers and Golden State Warriors',
-    ],
-    explanation:
-      'In the single-elimination NBA Cup quarterfinals, San Antonio defeated Dallas and Memphis beat Portland in the West, while Boston topped Detroit and Atlanta eliminated Philadelphia.',
+      'Both chambers cleared the two-thirds threshold just hours after President Donald Trump’s veto, marking the first veto override of his second term.',
     typeable: false,
   },
   {
-    id: 'cur-2026-12-08-11',
+    id: 'cur-2026-12-17-02',
     category: 'current-events',
     quizId: 'cur-weekly',
     difficulty: 'medium',
-    promptLabel: 'AI STANDARDS · DEC 2026',
+    promptLabel: 'WORLD POLITICS · DEC 2026',
     prompt:
-      'On December 7, 2026, OpenAI, Microsoft, Nvidia, and which productivity workspace company launched the "Interoperable Context" working group to make AI agent workflows portable across platforms?',
-    answer: 'Notion',
-    distractors: ['Slack', 'Atlassian', 'Figma'],
+      'Sworn in on December 10, 2026, after winning a 58–50 Knesset confidence vote, which retired general and Yashar party leader succeeded Benjamin Netanyahu as Prime Minister of Israel?',
+    answer: 'Gadi Eisenkot',
+    aliases: ['Eisenkot'],
+    distractors: ['Benny Gantz', 'Yair Lapid', 'Naftali Bennett'],
     explanation:
-      'Building on open standards like the Model Context Protocol (MCP) and Agent Skills, the Interoperable Context initiative aims to prevent enterprise vendor lock-in for AI instructions and knowledge.',
+      'Former IDF Chief of Staff Gadi Eisenkot became Israel’s 15th prime minister at the head of a minority coalition, ending Netanyahu’s latest term in office.',
     typeable: true,
   },
   {
-    id: 'cur-2026-12-08-12',
+    id: 'cur-2026-12-17-03',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'UK POLITICS · DEC 2026',
+    prompt:
+      'In a December 17, 2026 House of Commons address, British Prime Minister Andy Burnham pledged to abolish which centuries-old unelected chamber and replace it with an elected Senate?',
+    answer: 'House of Lords',
+    aliases: ['The House of Lords'],
+    distractors: ['House of Commons', 'Privy Council', 'Scottish Parliament'],
+    explanation:
+      'As part of his 10-year "Hope for Britain" plan, Burnham proposed replacing the 700-year-old House of Lords with an elected Senate of the Nations and Regions before 2030.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-04',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'easy',
+    promptLabel: 'TECH & AI · DEC 2026',
+    prompt:
+      'On December 10, 2026, TIME magazine named which Anthropic co-founder and CEO its 2026 Person of the Year?',
+    answer: 'Dario Amodei',
+    aliases: ['Amodei'],
+    distractors: ['Sam Altman', 'Demis Hassabis', 'Jensen Huang'],
+    explanation:
+      'After honoring the "Architects of AI" collectively in 2025, TIME selected Dario Amodei individually for leading Anthropic and shaping global debate over AI risks and capabilities.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-05',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'TECH POLICY · DEC 2026',
+    prompt:
+      'At a contentious December 17, 2026 Senate Banking Committee hearing, U.S. Commerce Secretary Howard Lutnick faced bipartisan scrutiny over restricted AI chips from which company reaching China?',
+    answer: 'Nvidia',
+    distractors: ['AMD', 'Intel', 'Qualcomm'],
+    explanation:
+      'Lawmakers grilled Lutnick over export-control enforcement after reports that billions of dollars in restricted Nvidia Blackwell chips were diverted to China through overseas intermediaries.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-06',
     category: 'current-events',
     quizId: 'cur-weekly',
     difficulty: 'hard',
-    promptLabel: 'TECH ACQUISITIONS · DEC 2026',
+    promptLabel: 'SPACE SCIENCE · DEC 2026',
     prompt:
-      'Expanding its push into physical AI and robotics simulation on December 7, 2026, chipmaker AMD announced the acquisition of which Warsaw-based simulation company?',
-    answer: 'Robotec.ai',
-    aliases: ['Robotec'],
-    distractors: ['Covariant', 'Figure AI', 'Skydio'],
+      'Published in Nature Astronomy on December 11, 2026, analyses of asteroid Bennu samples detected triphosphate—the three-phosphate chain essential to which cellular energy molecule?',
+    answer: 'ATP',
+    aliases: ['Adenosine triphosphate'],
+    distractors: ['Hemoglobin', 'Insulin', 'Collagen'],
     explanation:
-      'AMD’s acquisition of Robotec.ai combines physics-based digital twins and hardware-in-the-loop simulation with AMD Ryzen AI and Kria platforms to test autonomous systems before deployment.',
+      'NASA’s OSIRIS-REx samples from Bennu revealed extraterrestrial triphosphate alongside previously found adenine and ribose, completing the abiotic building-block kit for adenosine triphosphate (ATP).',
     typeable: true,
   },
   {
-    id: 'cur-2026-12-08-13',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'easy',
-    promptLabel: 'DESIGN & CULTURE · DEC 2026',
-    prompt:
-      'Announced on December 1, 2026, the Pantone Color Institute broke from recent soft neutrals by naming which luminous blue-green hue as its 2027 Color of the Year?',
-    answer: 'Aqua Splash',
-    aliases: ['PANTONE 14-4812', 'PANTONE 14-4812 Aqua Splash'],
-    distractors: ['Cloud Dancer', 'Mocha Mousse', 'Electric Coral'],
-    explanation:
-      'Following 2025’s Mocha Mousse and 2026’s Cloud Dancer, PANTONE 14-4812 Aqua Splash was chosen to evoke refreshing water, fluidity, and ecological mindfulness.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-14',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'easy',
-    promptLabel: 'MUSIC · DEC 2026',
-    prompt:
-      'When Spotify Wrapped 2026 launched on December 2, which artist made history as Spotify’s Global Top Artist for a record fifth time while Djo’s "End of Beginning" took the top global song?',
-    answer: 'Bad Bunny',
-    distractors: ['Taylor Swift', 'The Weeknd', 'Sabrina Carpenter'],
-    explanation:
-      'Surpassing 19.5 billion streams in 2026, Bad Bunny claimed his fifth Global Top Artist crown and also topped the global album chart with "DeBÍ TiRAR MáS FOToS."',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-15',
+    id: 'cur-2026-12-17-07',
     category: 'current-events',
     quizId: 'cur-weekly',
     difficulty: 'medium',
-    promptLabel: 'AWARDS SEASON · DEC 2026',
+    promptLabel: 'SPACE EXPLORATION · DEC 2026',
     prompt:
-      'When the 84th Golden Globe nominations were announced on December 7, 2026, which Christopher Nolan historical epic led all films with nine nominations?',
+      'In a December 16, 2026 Nature study, NASA’s OSIRIS-APEX spacecraft benchmarked exoplanet water detection by spotting sunlight glinting off Earth’s oceans while en route to which asteroid?',
+    answer: 'Apophis',
+    aliases: ['99942 Apophis', 'Asteroid Apophis'],
+    distractors: ['Bennu', 'Psyche', 'Ryugu'],
+    explanation:
+      'Rebranded from OSIRIS-REx to OSIRIS-APEX, the probe observed Earth’s "ocean glint" during a gravity-assist flyby on its journey to rendezvous with near-Earth asteroid Apophis.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-08',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'hard',
+    promptLabel: 'ASTRONOMY · DEC 2026',
+    prompt:
+      'Peaking overnight on December 13–14, 2026 under dark skies, the annual Geminid meteor shower is unusual because its debris comes not from a comet, but from which rocky asteroid?',
+    answer: '3200 Phaethon',
+    aliases: ['Phaethon'],
+    distractors: ['4 Vesta', '433 Eros', '16 Psyche'],
+    explanation:
+      'Unlike most major meteor showers spawned by icy comets, the Geminids originate from rocky asteroid 3200 Phaethon, whose dusty trail produced crisp displays beside a waxing crescent moon.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-09',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'easy',
+    promptLabel: 'COLLEGE FOOTBALL · DEC 2026',
+    prompt:
+      'On December 12, 2026, which Ohio State wide receiver won the 92nd Heisman Trophy after appearing on a record 96.35% of ballots?',
+    answer: 'Jeremiah Smith',
+    distractors: ['Devon Dampier', 'Gio Lopez', 'Darian Mensah'],
+    explanation:
+      'Jeremiah Smith led the FBS with 1,572 receiving yards and 20 touchdowns, becoming the sixth full-time wide receiver to win the Heisman and tying Ohio State with USC for eight winners.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-10',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'BASKETBALL · DEC 2026',
+    prompt:
+      'On December 11, 2026, the Boston Celtics defeated the San Antonio Spurs 94–84 to capture the NBA Cup in a final moved from Las Vegas to which historic arena in Indianapolis?',
+    answer: 'Hinkle Fieldhouse',
+    aliases: ['Hinkle'],
+    distractors: ['Allen Fieldhouse', 'Cameron Indoor Stadium', 'Assembly Hall'],
+    explanation:
+      'Butler University’s historic Hinkle Fieldhouse hosted the fourth NBA Cup championship game, where MVP Jayson Tatum’s 14 points, 18 rebounds, and 7 assists lifted Boston past San Antonio.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-11',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'CHESS · DEC 2026',
+    prompt:
+      'With a Game 13 draw on December 10, 2026 in Geneva, 21-year-old grandmaster Javokhir Sindarov defeated Gukesh Dommaraju 7.5–5.5 to become the first classical World Chess Champion from which country?',
+    answer: 'Uzbekistan',
+    distractors: ['Kazakhstan', 'Azerbaijan', 'Armenia'],
+    explanation:
+      'Sindarov became the 19th undisputed World Chess Champion and the second-youngest in history—trailing only Gukesh himself—in the youngest title match ever played.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-12',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'WORLD FOOTBALL · DEC 2026',
+    prompt:
+      'At its December 16, 2026 meeting in Doha, Qatar, the FIFA Council rejected a 64-team proposal and locked in how many teams for the centenary 2030 Men’s FIFA World Cup?',
+    answer: '48 teams',
+    aliases: ['48'],
+    distractors: ['32 teams', '40 teams', '56 teams'],
+    explanation:
+      'FIFA kept the 48-team format introduced in 2026 while confirming automatic qualification for all six 2030 host nations: Morocco, Portugal, Spain, Argentina, Paraguay, and Uruguay.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-13',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'easy',
+    promptLabel: 'GAMING · DEC 2026',
+    prompt:
+      'At The Game Awards 2026 in Los Angeles on December 10, 2026, which blockbuster Rockstar Games title swept eight trophies including Game of the Year?',
+    answer: 'Grand Theft Auto VI',
+    aliases: ['GTA VI', 'GTA 6', 'Grand Theft Auto 6'],
+    distractors: ['The Witcher IV', 'Death Stranding 2', 'Metroid Prime 4'],
+    explanation:
+      'Grand Theft Auto VI dominated the ceremony with eight wins from nine nominations, including Game of the Year, Best Game Direction, Best Narrative, and Best Performance for Manni L. Perez.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-14',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'easy',
+    promptLabel: 'MOVIES · DEC 2026',
+    prompt:
+      'Movie fans dubbed mid-December 2026’s double-feature theatrical clash "Dunesday" as Dune: Part Three opened alongside which Marvel blockbuster?',
+    answer: 'Avengers: Doomsday',
+    aliases: ['Doomsday'],
+    distractors: [
+      'Spider-Man: Brand New Day',
+      'Fantastic Four: First Steps',
+      'X-Men: Apocalypse',
+    ],
+    explanation:
+      'Both Dune: Part Three and Avengers: Doomsday hit theaters in a simultaneous December 18, 2026 release (with December 17 previews), fueling "Barbenheimer"-style marathon screenings.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-15',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'hard',
+    promptLabel: 'OSCARS · DEC 2026',
+    prompt:
+      'When the Academy unveiled the 99th Oscars shortlists across 12 categories on December 15, 2026, which Christopher Nolan epic led all films with seven shortlist appearances?',
     answer: 'The Odyssey',
     aliases: ['Odyssey'],
-    distractors: ['Project Hail Mary', 'La Bola Negra', 'The Invite'],
+    distractors: ['Dune: Part Three', 'Project Hail Mary', 'The Drama'],
     explanation:
-      'The Odyssey led the Golden Globe film field ahead of La Bola Negra and The Invite (seven nominations each), while returning host Nikki Glaser earned a stand-up nomination and Sylvester Stallone was named Cecil B. DeMille Award honoree.',
+      'The Odyssey topped the initial Oscar shortlists with seven mentions—including Cinematography, Visual Effects, Sound, and Original Score—ahead of Dune: Part Three’s five.',
     typeable: true,
   },
   {
-    id: 'cur-2026-12-08-16',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'hard',
-    promptLabel: 'FILM CRITICS · DEC 2026',
-    prompt:
-      'Announced on December 1, 2026, Nathan Fielder’s "You Can See Everything" made history at the 92nd New York Film Critics Circle Awards by becoming the first non-fiction film to win which top category?',
-    answer: 'Best Film',
-    aliases: ['Best Picture'],
-    distractors: ['Best Documentary', 'Best First Film', 'Best Screenplay'],
-    explanation:
-      'You Can See Everything won Best Film at the NYFCC Awards—marking the first time a documentary claimed the group’s top prize—and helped earn Nathan Fielder TIME’s 2026 Entertainer of the Year.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-17',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'medium',
-    promptLabel: 'NATIONAL BOARD OF REVIEW · DEC 2026',
-    prompt:
-      'Named Best Film and Best Director (Phil Lord and Christopher Miller) by the National Board of Review on December 2, 2026, which sci-fi film adapted from Andy Weir’s novel also won Best Adapted Screenplay?',
-    answer: 'Project Hail Mary',
-    distractors: ['The Odyssey', 'Blade Runner 2099', 'Wild Horse Nine'],
-    explanation:
-      'Written for the screen by Drew Goddard from Andy Weir’s bestselling novel, Project Hail Mary swept major National Board of Review honors ahead of the Golden Globes.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-18',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'medium',
-    promptLabel: 'CONSUMER AI · DEC 2026',
-    prompt:
-      'Expanding its personal AI assistant Muse to the European Union and Apple CarPlay on December 7, 2026, Meta also introduced what $299 pocketable hardware companion?',
-    answer: 'Muse Charm',
-    aliases: ['Charm'],
-    distractors: ['Ray-Ban Display', 'Meta Pin', 'Horizon Orb'],
-    explanation:
-      'Powered by Meta’s Muse Spark model, the Muse AI agent rolled out across the EU alongside CarPlay voice integration and the $299 Muse Charm wearable hardware device.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-19',
-    category: 'current-events',
-    quizId: 'cur-weekly',
-    difficulty: 'medium',
-    promptLabel: 'PLANETARY SCIENCE · DEC 2026',
-    prompt:
-      'Published in Science Advances on December 8, 2026, researchers showed that freezing and fragmentation inside cryovolcanic plumes on which moon of Saturn naturally concentrates organic molecules into ice grains?',
-    answer: 'Enceladus',
-    distractors: ['Titan', 'Mimas', 'Iapetus'],
-    explanation:
-      'As ocean droplets shoot through Enceladus’s "tiger stripe" icy fractures, freezing concentrates salts and organics into distinct grains, improving odds for future life-detection missions.',
-    typeable: true,
-  },
-  {
-    id: 'cur-2026-12-08-20',
+    id: 'cur-2026-12-17-16',
     category: 'current-events',
     quizId: 'cur-weekly',
     difficulty: 'easy',
-    promptLabel: 'WORLD DIPLOMACY · DEC 2026',
+    promptLabel: 'CLUB FOOTBALL · DEC 2026',
     prompt:
-      'On December 8, 2026, Chinese President Xi Jinping hosted which European Union country’s prime minister, Donald Tusk, in Beijing to mark 10 years of their comprehensive strategic partnership?',
-    answer: 'Poland',
-    aliases: ['Republic of Poland'],
-    distractors: ['Germany', 'France', 'Finland'],
+      'On December 16, 2026 in Qatar, which European football club defeated South Africa’s Mamelodi Sundowns 2–0 to win the 2026 FIFA Intercontinental Cup?',
+    answer: 'Paris Saint-Germain',
+    aliases: ['PSG'],
+    distractors: ['Real Madrid', 'Liverpool', 'Bayern Munich'],
     explanation:
-      'Meeting at the Great Hall of the People, Xi Jinping and Polish Prime Minister Donald Tusk discussed bilateral trade, green transitions, and broader China–Europe relations.',
+      'Goals from Ferran Torres and Quentin Ndjantou at Ahmad bin Ali Stadium in Al Rayyan lifted Paris Saint-Germain to the 2026 FIFA Intercontinental Cup trophy.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-17',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'BANKING & AI · DEC 2026',
+    prompt:
+      'Citing liability and fraud risks from autonomous tools "going astray," which London-headquartered global bank moved in mid-December 2026 to block third-party AI agents from accessing customer accounts?',
+    answer: 'HSBC',
+    distractors: ['Barclays', 'Standard Chartered', 'Lloyds Bank'],
+    explanation:
+      'HSBC barred external AI assistants from initiating payments, transfers, or account changes, warning that automated agents must meet strict identity and liability safeguards first.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-18',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'hard',
+    promptLabel: 'BADMINTON · DEC 2026',
+    prompt:
+      'Hosted from December 9 to 13, 2026, which Chinese city staged the BWF World Tour Finals where Anders Antonsen and Wang Zhiyi captured the singles titles?',
+    answer: 'Hangzhou',
+    distractors: ['Shanghai', 'Shenzhen', 'Guangzhou'],
+    explanation:
+      'At the Hangzhou Olympic Sports Centre Gymnasium, Denmark’s Anders Antonsen won men’s singles and China’s Wang Zhiyi took women’s singles to close the 2026 BWF season.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-19',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'SPACE TELESCOPES · DEC 2026',
+    prompt:
+      'On December 16, 2026, NASA unveiled a Hubble Space Telescope image of an "ocean of stars" in the Milky Way’s galactic bulge to lay groundwork for which newly commissioned space telescope?',
+    answer: 'Nancy Grace Roman Space Telescope',
+    aliases: ['Roman Space Telescope', 'Roman', 'Nancy Grace Roman'],
+    distractors: ['Vera C. Rubin Observatory', 'Euclid Space Telescope', 'SPHEREx'],
+    explanation:
+      'Hubble’s high-resolution survey of the crowded Milky Way bulge helps astronomers interpret wide-field data from the Nancy Grace Roman Space Telescope, which reached L2 in December 2026.',
+    typeable: true,
+  },
+  {
+    id: 'cur-2026-12-17-20',
+    category: 'current-events',
+    quizId: 'cur-weekly',
+    difficulty: 'medium',
+    promptLabel: 'GLOBAL CULTURE · DEC 2026',
+    prompt:
+      'On December 10, 2026, Nobel Prize ceremonies in Stockholm and Oslo marked which milestone anniversary of the very first Nobel Prizes awarded in 1901?',
+    answer: '125th anniversary',
+    aliases: ['125th', '125 years', '125'],
+    distractors: ['100th anniversary', '120th anniversary', '150th anniversary'],
+    explanation:
+      'First presented on December 10, 1901, the Nobel Prizes celebrated their 125th anniversary in 2026 across Stockholm and Oslo.',
     typeable: true,
   },
 ];
